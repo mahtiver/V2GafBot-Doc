@@ -1,0 +1,142 @@
+[
+ {
+  "id": "home",
+  "title": "قبل از شروع",
+  "group": "شروع",
+  "file": "content/home.md",
+  "keywords": "امنیت محرمانه دسترسی"
+ },
+ {
+  "id": "dashboard",
+  "title": "صفحه اصلی پنل ادمین",
+  "group": "شروع",
+  "file": "content/dashboard.md",
+  "keywords": "داشبورد وضعیت خاموش کردن"
+ },
+ {
+  "id": "botadmin",
+  "title": "مدیریت ربات",
+  "group": "مدیریت ربات",
+  "file": "content/botadmin.md",
+  "keywords": "مدیریت بات مهم تنظیمات ربات روش پرداخت تخفیف قوانین ایونت آیکون رنگ مینی اپ"
+ },
+ {
+  "id": "panels",
+  "title": "پنل‌ها",
+  "group": "مدیریت ربات",
+  "file": "content/panels.md",
+  "keywords": "سرور اتصال خطا قطع آدرس پنل یوزرنیم username پسورد password رمز عبور نام کاربری"
+ },
+ {
+  "id": "categories",
+  "title": "دسته‌بندی‌ها",
+  "group": "مدیریت ربات",
+  "file": "content/categories.md",
+  "keywords": "محصول پلن تعرفه حجم فروش"
+ },
+ {
+  "id": "charging",
+  "title": "مبالغ شارژ، اکانت تست و هدیه استارت",
+  "group": "مدیریت ربات",
+  "file": "content/charging.md",
+  "keywords": "شارژ تست رایگان آزمایشی هدیه"
+ },
+ {
+  "id": "subscription",
+  "title": "آدرس سابسکریپشن، آموزش‌ها و سرویس گیمینگ",
+  "group": "مدیریت ربات",
+  "file": "content/subscription.md",
+  "keywords": "لینک اشتراک دامنه ساب ویدیو گیم"
+ },
+ {
+  "id": "channels",
+  "title": "کانال اعتماد و عضویت اجباری",
+  "group": "مدیریت ربات",
+  "file": "content/channels.md",
+  "keywords": "جوین اجباری عضویت کانال اعتماد"
+ },
+ {
+  "id": "reports",
+  "title": "گروه گزارشات",
+  "group": "مدیریت ربات",
+  "file": "content/reports.md",
+  "keywords": "گزارش گروه تاپیک topic setnotif اعلان دیتابیس Mehti2005 راه اندازی"
+ },
+ {
+  "id": "backup",
+  "title": "بکاپ دیتابیس",
+  "group": "مدیریت ربات",
+  "file": "content/backup.md",
+  "keywords": "پشتیبان بکاپ بازیابی"
+ },
+ {
+  "id": "wallet",
+  "title": "کیف پول و تراکنش‌ها",
+  "group": "پنل ادمین",
+  "file": "content/wallet.md",
+  "keywords": "شارژ واریز رسید پرداخت تأیید رد کد پیگیری مالی"
+ },
+ {
+  "id": "users",
+  "title": "کاربران",
+  "group": "پنل ادمین",
+  "file": "content/users.md",
+  "keywords": "مشتری آیدی یوزرنیم"
+ },
+ {
+  "id": "referral",
+  "title": "زیرمجموعه‌گیری",
+  "group": "پنل ادمین",
+  "file": "content/referral.md",
+  "keywords": "رفرال معرف دعوت پورسانت کمیسیون پاداش"
+ },
+ {
+  "id": "broadcast",
+  "title": "پیام همگانی",
+  "group": "پنل ادمین",
+  "file": "content/broadcast.md",
+  "keywords": "برودکست نظرسنجی"
+ },
+ {
+  "id": "logs",
+  "title": "لاگ‌ها",
+  "group": "پنل ادمین",
+  "file": "content/logs.md",
+  "keywords": "گزارش سابقه تاریخچه"
+ },
+ {
+  "id": "alerts",
+  "title": "مرکز اعلان‌ها",
+  "group": "پنل ادمین",
+  "file": "content/alerts.md",
+  "keywords": "نوتیفیکیشن کانال گروه تاپیک"
+ },
+ {
+  "id": "admins",
+  "title": "مدیریت ادمین‌ها",
+  "group": "پنل ادمین",
+  "file": "content/admins.md",
+  "keywords": "مجوز سطح دسترسی"
+ },
+ {
+  "id": "menu",
+  "title": "چیدمان و دکمه‌های منو",
+  "group": "پنل ادمین",
+  "file": "content/menu.md",
+  "keywords": "کیبورد دکمه ظاهر"
+ },
+ {
+  "id": "other",
+  "title": "سایر بخش‌ها",
+  "group": "پنل ادمین",
+  "file": "content/other.md",
+  "keywords": "تیکت نماینده تخفیف قوانین پشتیبانی مینی اپ"
+ },
+ {
+  "id": "checklist",
+  "title": "چک‌لیست روزانه و قوانین کاری",
+  "group": "روال کاری",
+  "file": "content/checklist.md",
+  "keywords": "شیفت وظایف ممنوع"
+ }
+]

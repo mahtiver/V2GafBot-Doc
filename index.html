@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>راهنمای ادمین V2Gaf</title>
+<meta name="description" content="آموزش کار با پنل مدیریت ربات V2Gaf">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/Vazirmatn-Medium.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('v2-admin-theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){document.documentElement.dataset.theme='light'}</script>
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/data.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#page" id="skip">رفتن به مطلب</a>
+<div class="layout">
+<aside id="rail" aria-label="راهنمای فارسی">
+<a class="brand" href="#/home"><img src="assets/mark.svg" width="38" height="38" alt=""><b dir="ltr">V2Gaf</b><span dir="ltr">2.12.2</span></a>
+<button id="search" class="searchbutton"><i data-icon="search"></i>جست‌وجو در راهنما<kbd dir="ltr">Ctrl K</kbd></button>
+<nav id="navigation" aria-label="صفحات مستندات"></nav>
+</aside>
+<button id="shade" hidden aria-label="بستن فهرست"></button>
+<main>
+<header>
+<button id="toggle" aria-expanded="false" aria-controls="rail" aria-label="نمایش فهرست"><i data-icon="hamburger"></i></button>
+<span class="mobileBrand" dir="ltr">V2Gaf</span>
+<div id="crumb"></div>
+<div class="actions">
+<button id="fast" aria-label="جست‌وجو"><i data-icon="search"></i></button>
+<button id="theme" aria-label="تغییر پوسته"></button>
+</div>
+</header>
+<div class="reader">
+<article id="page" tabindex="-1"></article>
+<nav id="outline" aria-label="در این صفحه"></nav>
+</div>
+</main>
+</div>
+<dialog id="find" aria-label="جست‌وجو در مستندات">
+<form method="dialog"><i data-icon="search"></i><input id="query" placeholder="مثلاً: شارژ، بکاپ، پنل…" autocomplete="off" aria-label="عبارت جست‌وجو"><button aria-label="بستن جست‌وجو">Esc</button></form>
+<div id="matches" aria-live="polite"></div>
+</dialog>
+<dialog id="lightbox" aria-label="تصویر تمام‌صفحه"><button type="button" aria-label="بستن">✕</button><img alt=""></dialog>
+<div id="notice" role="status" hidden></div>
+<noscript>برای مشاهدهٔ راهنما جاوااسکریپت را فعال کنید.</noscript>
+</body></html>
