@@ -33,11 +33,12 @@ document.querySelectorAll('[data-icon]').forEach(x=>x.innerHTML=icon(x.dataset.i
 const nav=$('#navigation'),article=$('#page'),dialog=$('#find'),field=$('#query'),match=$('#matches');
 const url=id=>'#/'+id;
 const VIP='مدیریت ربات';
+const TG='پنل ادمین';
 const star='<em class="vip">⭐ مهم</em>';
 let lastGroup='', index=-1, runningTimer;
 for(const p of pages){
- if(p.group!==lastGroup){lastGroup=p.group; nav.insertAdjacentHTML('beforeend','<h2'+(p.group===VIP?' class="viphead">'+p.group+' '+star:'>'+p.group)+'</h2>')}
- nav.insertAdjacentHTML('beforeend','<a'+(p.group===VIP?' class="vipl"':'')+' href="'+url(p.id)+'">'+icon(p.id)+p.title+'</a>');
+ if(p.group!==lastGroup){lastGroup=p.group; nav.insertAdjacentHTML('beforeend','<h2'+(p.group===VIP?' class="viphead">'+p.group+' '+star:(p.group===TG?' class="tghead">':'>')+p.group)+'</h2>')}
+ nav.insertAdjacentHTML('beforeend','<a'+(p.group===VIP?' class="vipl"':p.group===TG?' class="tgl"':'')+' href="'+url(p.id)+'">'+icon(p.id)+p.title+'</a>');
 }
 function drawer(show){
  document.body.classList.toggle('open',show);
@@ -82,6 +83,7 @@ function visit(){
     nav.scrollTop=active.offsetTop-245;
  $('#crumb').innerHTML='<a href="#/home">مستندات</a>'+icon('left')+p.group+icon('left')+'<span>'+p.title+'</span>';
  document.body.classList.toggle('important',p.group===VIP);
+ document.body.classList.toggle('tg',p.group===TG);
  let html=(p.group===VIP?'<div class="vipbar">⭐ بخش مهم: مدیریت ربات</div>':'')+'<h1>'+p.heading+'</h1>',toc='<b>در این صفحه</b>',s=0;
  for(const [kind,v,code] of p.blocks){
   if(kind==='p')html+='<p>'+v+'</p>';
@@ -167,8 +169,15 @@ const box=$('#lightbox');
 article.addEventListener('click',e=>{
  const b=e.target.closest('.shot');if(!b)return;
  const im=b.querySelector('img');box.querySelector('img').src=im.src;box.querySelector('img').alt=im.alt;
- box.showModal();
+ box.showModal();fit();
 });
+function fit(){
+ const im=box.querySelector('img');if(!box.open)return;
+ if(!im.naturalWidth){im.onload=fit;return}
+ const k=Math.min((box.clientWidth-40)/im.naturalWidth,(box.clientHeight-48)/im.naturalHeight,2.5);
+ im.style.width=im.naturalWidth*k+'px';im.style.height=im.naturalHeight*k+'px';
+}
+window.addEventListener('resize',fit);
 box.onclick=e=>{if(e.target.tagName!=='IMG')box.close()};
 window.addEventListener('hashchange',()=>box.close());
 window.addEventListener('hashchange',visit);

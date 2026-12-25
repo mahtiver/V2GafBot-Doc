@@ -109,10 +109,11 @@ figure{margin:0;max-width:min(320px,100%);text-align:center}
 .shot{display:block;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#0f1621;cursor:zoom-in}
 .shot img{display:block;max-width:100%;max-height:420px;width:auto;height:auto}
 figcaption{font-size:12.5px;color:var(--muted);margin-top:5px}
-#lightbox{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:56px 12px 12px;border:0;border-radius:0;background:#05090df5}
+#lightbox{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;background:#05090df5;overflow:hidden}
 #lightbox[open]{display:flex;align-items:center;justify-content:center}
-#lightbox img{width:100%;height:100%;object-fit:contain;min-height:0}
-#lightbox button{position:absolute;top:10px;left:12px;width:40px;height:40px;justify-content:center;border-radius:50%;background:#ffffff26;color:#fff;font-size:20px}
+#lightbox .frame{position:relative;line-height:0}
+#lightbox img{display:block;border-radius:10px}
+#lightbox button{position:absolute;top:-16px;right:-16px;width:44px;height:44px;justify-content:center;border-radius:50%;background:#e53935;color:#fff;font-size:22px;font-weight:800;line-height:1;border:2px solid #fff;box-shadow:0 2px 10px #0008}
 /* important section */
 :root{--vip:#c62828;--vipbg:#fdecec}
 :root[data-theme=dark]{--vip:#ff7b7b;--vipbg:#3a1a1d}
@@ -124,3 +125,13 @@ figcaption{font-size:12.5px;color:var(--muted);margin-top:5px}
 body.important article h1,body.important article h2,body.important #crumb span{color:var(--vip)}
 body.important .note{background:var(--vipbg);border-color:var(--vip)}
 body.important .note i,body.important li::marker{color:var(--vip)}
+/* admin panel section: Telegram blue */
+:root{--tg:#1c87c9;--tgbg:#e6f4fd}
+:root[data-theme=dark]{--tg:#4cb8f5;--tgbg:#12314a}
+#navigation h2.tghead{color:var(--tg);font-size:14px}
+#navigation a.tgl{color:var(--tg);border-inline-start:3px solid var(--tg);border-radius:0 8px 8px 0;background:var(--tgbg);margin:2px 0}
+#navigation a.tgl[aria-current]{background:var(--tg);color:var(--bg)}
+body.tg article h1,body.tg article h2,body.tg #crumb span,body.tg #outline a.current{color:var(--tg)}
+body.tg #outline a.current{border-color:var(--tg)}
+body.tg .note{background:var(--tgbg);border-color:var(--tg)}
+body.tg .note i,body.tg li::marker{color:var(--tg)}
